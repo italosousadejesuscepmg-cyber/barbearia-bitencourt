@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Barbearia Bitencourt · Cidade Ocidental</title>
+  <meta name="description" content="Corte, barba e sobrancelha em Cidade Ocidental, de segunda a domingo, por ordem de chegada. Veja os preços e pergunte da fila pelo WhatsApp.">
+  <meta property="og:title" content="Barbearia Bitencourt · Cidade Ocidental">
+  <meta property="og:description" content="Corte, barba e sobrancelha, de segunda a domingo, por ordem de chegada.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://italosousadejesuscepmg-cyber.github.io/barbearia-bitencourt/img/capa-link.jpg">
+  <!-- proposta: tirar esta linha quando o site for o oficial -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#070707">
+  <link rel="icon" href="./marca.svg" type="image/svg+xml">
+  <!-- primeira pintura: nunca a página crua. A abertura liga aqui, antes de qualquer arquivo, com o CSS crítico dela
+       inline (fundo preto, textura de cabelo, nome escondido até a fonte chegar); a folha do site vem em <link> -->
+  <script>
+    (function () {
+      var d = document.documentElement;
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('abertura-on');
+      // a abertura toca sempre do topo (o navegador não devolve a rolagem antiga no recarregamento)
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      // se o JS não subir em 4 s, a abertura cai e a página aparece normal
+      setTimeout(function () { if (!window.__aberturaViva) { d.classList.remove('abertura-on'); d.classList.add('abertura-fim'); } }, 4000);
+    })();
+  </script>
+  <style>html{--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark;background:#070707}html:not(.assentou) *,html:not(.assentou) :before,html:not(.assentou) :after{transition:none!important}body{background:#070707;margin:0}.abertura-on body{overflow:hidden}html:not(.js-pronto) .cardapio{margin-top:0!important}.abertura-on .nav,.abertura-on [data-ui],.abertura-on .hero__p{opacity:0}.abertura-on .hero__cabelo{opacity:1}.hero__cabelo{opacity:0;background:#070707 50%/cover no-repeat;position:absolute;inset:0}.abertura-on .hero__cabelo{background-image:url(img/cabelo.webp)}</style>
+  <link rel="preload" href="./img/cabelo.webp" as="image" fetchpriority="high">
+  <script type="module" crossorigin src="./assets/index-DyYozGxz.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-stby8S3H.css">
+</head>
+<body>
+  <a class="pular-conteudo" href="#cardapio">Pular para os serviços</a>
+
+  <header class="nav" data-tema="escuro">
+    <a class="nav__logo" href="#topo" aria-label="Barbearia Bitencourt, voltar ao início">
+      <svg class="marca" viewBox="0 0 100 100" aria-hidden="true"><use href="#marca"/></svg>
+      <span>Bitencourt</span>
+    </a>
+    <nav class="nav__links" aria-label="Seções">
+      <a href="#cardapio">Serviços</a>
+      <a href="#espelhos">Estilos</a>
+      <a href="#cortes">Cortes</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="#endereco">Endereço</a>
+    </nav>
+    <button class="botao botao--claro botao--seta nav__cta" type="button" data-agendar>Vou aí</button>
+  </header>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <!-- a marca: redesenhada a partir da fachada da Bitencourt (trocar pelo arquivo oficial quando vier) -->
+      <symbol id="marca" viewBox="0 0 100 100"><path fill="currentColor" fill-rule="evenodd" d="M46.6 100.0C46.4 100.0 45.9 99.9 45.5 99.9C44.0 99.9 39.8 99.0 37.3 98.3C30.1 96.0 24.9 93.0 18.7 87.3C17.6 86.3 16.8 85.6 16.5 85.5C14.8 85.0 9.4 77.2 7.8 72.9C7.6 72.6 7.3 71.8 7.1 71.2C5.4 66.7 4.6 61.8 5.0 58.1C5.1 56.7 4.9 55.7 4.5 55.0C4.0 54.2 4.1 49.2 4.7 46.0C5.4 41.9 5.7 40.6 6.7 37.6C8.9 31.1 14.5 22.6 19.2 18.6C19.6 18.3 20.3 17.7 20.9 17.2C21.4 16.7 22.4 15.9 23.1 15.4C23.8 15.0 24.8 14.2 25.4 13.7C27.2 12.3 27.8 12.2 28.2 13.0C28.6 13.8 28.3 14.8 27.4 15.1C26.4 15.5 26.3 18.5 27.2 19.5C28.1 20.5 28.0 20.8 26.6 21.7C26.2 21.9 26.2 21.9 26.9 21.1C28.2 19.5 25.0 21.9 22.4 24.6C20.1 26.9 18.3 29.0 17.0 31.2C16.8 31.6 16.5 32.0 16.4 32.0C16.4 32.1 16.1 32.5 15.9 32.9C15.7 33.4 15.2 34.3 14.8 35.1C14.0 36.4 13.6 37.3 13.5 38.1C13.4 38.4 13.3 38.7 13.1 38.9C13.0 39.1 12.8 39.6 12.7 39.9C12.5 40.3 12.3 41.0 12.1 41.4C11.5 43.0 10.7 46.8 10.6 48.6C10.5 49.5 10.4 50.6 10.3 51.0C10.0 53.3 10.3 57.9 10.9 60.9C11.1 61.5 11.2 62.3 11.3 62.7C11.3 63.1 11.5 63.6 11.5 63.9C11.6 64.1 11.8 64.8 12.0 65.5C12.4 66.8 13.2 69.2 13.6 69.9C13.7 70.1 13.9 70.7 14.1 71.2C14.4 72.0 14.9 72.8 15.4 73.3C15.6 73.5 15.8 73.7 15.8 73.9C15.8 74.1 16.0 74.3 16.1 74.4C16.5 74.8 17.5 76.1 18.4 77.3C21.6 81.8 26.6 86.2 32.3 89.7C33.0 90.1 33.4 90.5 33.6 90.8C34.2 91.6 36.1 92.4 36.9 92.1C37.2 92.0 37.4 92.0 37.7 92.1C37.9 92.1 38.6 92.3 39.1 92.4C39.7 92.5 40.7 92.8 41.4 92.9C46.4 94.1 54.6 94.0 58.9 92.7C59.3 92.6 60.0 92.4 60.5 92.3C70.3 89.8 80.1 81.2 84.5 71.3C86.4 66.9 87.7 62.9 88.0 60.2C88.1 59.6 88.2 58.8 88.3 58.4C88.3 58.1 88.4 57.1 88.5 56.2C88.6 55.4 88.7 54.3 88.8 53.8C89.3 50.8 87.1 41.1 84.9 36.9C84.5 36.0 84.3 35.1 84.5 34.5C84.7 34.1 84.7 33.7 84.7 33.5C84.6 33.2 84.7 32.4 84.8 31.7C85.0 29.9 85.0 29.8 84.5 29.2C84.0 28.5 84.0 27.9 84.6 26.9C85.0 26.2 85.1 26.1 85.0 25.5C84.8 23.9 86.6 23.6 87.5 25.1C87.6 25.4 88.0 25.8 88.2 26.1C88.5 26.4 88.8 26.9 88.9 27.1C88.9 27.4 89.2 28.0 89.5 28.4C89.8 28.9 90.2 29.7 90.5 30.2C90.8 30.8 91.0 31.3 91.1 31.4C91.3 31.8 91.8 33.1 92.0 33.7C92.1 34.0 92.2 34.3 92.3 34.5C92.6 35.0 93.7 37.9 93.7 38.5C93.8 38.9 93.9 39.3 94.0 39.5C94.2 39.8 94.7 41.8 95.0 43.7C95.1 44.2 95.2 44.7 95.3 45.0C95.7 46.6 95.7 47.9 95.4 48.2C95.2 48.4 95.3 48.6 95.6 48.9C95.9 49.2 96.0 50.3 95.9 54.1C95.9 56.0 95.8 56.2 95.5 56.2C95.3 56.1 95.3 56.2 95.2 56.5C94.9 57.7 94.9 59.4 95.3 58.9C95.4 58.6 95.6 58.8 95.5 59.0C95.4 59.1 95.3 59.2 95.2 59.1C95.1 59.1 95.0 59.3 94.8 59.9C94.5 60.8 94.6 61.4 94.9 61.4C95.3 61.4 95.2 62.1 94.7 62.6C94.3 63.0 94.0 64.3 94.2 64.8C94.3 64.9 94.3 65.1 94.2 65.3C94.1 65.4 93.9 65.8 93.8 66.1C93.6 66.4 93.4 66.8 93.3 67.0C93.1 67.2 92.9 67.8 92.8 68.2C92.7 68.7 92.5 69.3 92.4 69.5C92.2 69.8 92.1 70.2 92.0 70.4C92.0 70.6 91.8 71.1 91.6 71.6C91.3 72.0 91.1 72.5 91.1 72.7C91.0 73.2 90.2 74.8 89.6 75.8C89.3 76.2 88.9 76.9 88.7 77.3C87.4 80.0 83.2 85.3 80.1 88.1C74.5 93.2 66.3 97.7 60.3 98.9C59.8 99.0 58.9 99.2 58.3 99.3C55.3 99.9 48.1 100.4 46.6 100.0ZM39.7 91.9C39.3 91.5 39.4 91.0 39.8 90.7C40.1 90.4 40.2 90.3 42.4 89.6C44.3 88.9 45.7 88.2 45.7 87.9C45.7 87.6 45.3 87.5 44.8 87.8C43.9 88.3 40.4 87.4 40.0 86.6C39.6 85.9 40.4 85.3 41.5 85.6C41.8 85.7 43.0 85.9 44.0 86.2C45.0 86.4 46.0 86.6 46.2 86.7C46.4 86.8 46.8 86.9 47.2 86.9C47.9 86.9 48.0 86.9 48.3 87.2C48.9 88.0 50.2 88.0 51.0 87.4C51.5 86.9 51.6 86.9 52.1 86.9C52.5 86.9 53.0 86.8 53.4 86.6C53.8 86.5 54.5 86.3 55.0 86.2C55.5 86.1 56.5 85.9 57.2 85.7C59.1 85.3 59.4 85.3 59.4 86.2C59.4 87.2 56.1 88.3 54.6 87.8C54.1 87.6 53.9 87.6 53.9 87.9C53.9 88.3 56.2 89.4 58.5 90.0C59.8 90.4 59.8 90.4 60.0 90.8C60.2 91.4 59.9 92.1 59.3 92.1C58.0 92.1 54.7 90.5 52.6 88.8C51.8 88.3 47.6 88.3 46.9 88.8C44.7 90.7 40.3 92.5 39.7 91.9ZM51.1 85.1C50.5 84.8 50.3 84.0 50.7 83.5C51.1 83.0 52.5 82.2 53.1 82.1C53.7 82.0 54.7 81.5 55.4 81.1C55.7 80.9 56.4 80.5 57.0 80.2C58.7 79.2 61.2 77.6 62.5 76.4C63.2 75.7 64.1 74.9 64.7 74.5C70.1 70.4 73.6 63.6 74.6 54.8C74.7 54.1 74.9 53.3 74.9 53.1C75.1 52.8 75.1 52.8 74.9 52.5C74.4 51.9 74.2 50.8 74.3 49.8C74.5 48.6 74.6 48.5 75.8 48.5C76.3 48.5 77.3 48.5 77.9 48.4C79.0 48.3 79.1 48.3 79.4 48.5C80.2 48.9 80.3 49.9 79.7 50.5C79.2 50.9 79.1 53.8 79.6 54.0C80.0 54.2 80.0 55.0 79.6 55.0C79.4 55.0 79.4 55.1 79.3 56.0C79.2 57.0 79.2 57.1 79.5 56.9C79.7 56.7 79.8 56.9 79.8 57.3C79.8 57.8 79.5 58.6 79.2 58.7C79.0 58.8 78.7 59.4 78.6 60.0C78.5 60.2 78.4 60.9 78.2 61.5C78.1 62.1 77.9 62.9 77.9 63.2C77.8 63.6 77.7 64.1 77.5 64.4C77.3 64.7 77.0 65.3 76.8 65.7C76.6 66.2 76.3 66.8 76.2 67.1C75.0 69.3 74.5 70.3 74.1 70.7C71.6 74.2 70.4 75.6 68.0 77.5C64.1 80.8 57.3 83.9 54.1 83.9C53.3 83.9 52.8 84.2 52.6 84.7C52.2 85.3 51.7 85.4 51.1 85.1ZM39.1 83.3C36.2 82.8 34.5 82.0 32.2 80.2C31.6 79.7 31.2 79.5 30.9 79.5C29.3 79.2 27.8 76.3 28.4 74.5C28.7 73.8 28.7 73.8 28.4 73.2C28.1 72.6 28.1 70.1 28.4 66.8C28.7 64.2 29.0 63.3 29.8 62.4C30.4 61.7 30.1 61.4 28.3 60.9C26.1 60.3 26.0 58.3 28.2 58.0C29.1 57.9 29.4 57.3 29.7 55.5C30.0 53.5 32.0 51.8 33.7 51.9C34.5 52.0 34.5 52.0 35.2 51.5C36.4 50.7 37.5 50.6 38.2 51.3C38.3 51.5 38.7 51.8 39.0 51.9C39.6 52.1 40.2 52.7 40.5 53.3C40.6 53.5 40.7 53.5 41.4 53.2C42.3 52.9 42.8 52.9 43.1 53.1C43.3 53.3 43.6 53.5 43.9 53.7C44.2 53.9 44.5 54.2 44.6 54.4C45.2 55.3 45.6 55.4 46.3 54.8C46.9 54.2 47.2 54.1 48.0 54.1C48.7 54.1 49.3 53.9 53.1 52.5C57.9 50.6 60.0 47.1 61.0 39.1C61.1 38.4 60.1 35.3 59.1 32.9C58.8 32.2 58.4 31.3 58.3 30.8C58.1 30.4 57.8 29.6 57.6 29.1C56.6 26.6 56.3 25.6 56.3 24.3C56.2 23.6 56.2 22.8 56.1 22.4C55.9 21.9 56.0 21.8 56.2 21.2C56.3 20.9 56.5 20.3 56.5 19.9C56.6 19.5 56.7 19.0 56.8 18.8C57.0 18.3 56.8 18.1 55.6 18.2C54.1 18.2 53.7 18.2 53.1 18.1C52.7 18.0 52.6 18.0 52.7 18.2C52.7 18.3 53.0 18.4 53.6 18.4C54.6 18.5 55.0 18.6 54.7 18.7C54.5 18.8 52.1 18.6 51.3 18.4C50.5 18.3 50.0 18.0 50.1 17.9C50.3 17.7 50.2 17.6 49.4 17.4C48.4 17.2 46.8 17.2 46.2 17.4C45.7 17.6 44.7 17.8 42.8 17.9C42.4 17.9 42.0 18.0 42.0 18.0C42.0 18.2 42.6 18.3 43.0 18.2C43.6 18.0 44.2 18.2 43.9 18.4C43.4 18.8 41.6 18.8 40.9 18.4C40.6 18.3 40.6 18.3 40.9 18.2C41.6 18.0 41.5 18.0 40.6 17.7C39.0 17.1 38.5 17.2 37.5 18.6C36.5 19.9 35.4 20.8 34.1 21.1C33.1 21.3 32.9 21.5 33.5 21.6C33.8 21.6 34.1 21.6 34.7 21.3C35.1 21.2 35.6 21.0 35.7 21.0C36.0 20.8 35.9 21.1 35.4 21.4C33.9 22.4 31.7 22.0 31.3 20.7C31.3 20.5 31.1 20.0 30.9 19.6C30.6 18.9 30.6 18.8 30.7 18.3C30.8 17.8 30.8 17.7 30.6 17.4C30.2 16.7 30.4 16.0 32.6 11.9C33.8 9.5 34.2 8.3 34.4 6.7C34.7 4.2 35.2 3.6 38.5 2.2C40.6 1.3 41.3 1.1 42.1 1.2C43.4 1.4 43.5 1.3 44.2 0.8C45.5 -0.2 46.3 -0.2 47.6 0.6C48.4 1.0 48.5 1.1 49.4 1.2C51.1 1.3 52.0 1.8 52.9 3.1C53.7 4.3 53.8 4.4 56.1 3.6C58.6 2.8 61.3 3.0 63.7 4.1C64.3 4.4 65.0 4.7 65.3 4.8C67.7 5.5 70.5 7.4 72.4 9.7C72.9 10.3 74.1 11.6 75.0 12.5C76.6 14.1 77.7 15.4 78.7 17.1C79.0 17.6 79.6 18.5 79.9 19.1C81.6 21.7 82.3 24.1 81.7 25.2C80.9 27.0 80.7 28.5 81.2 29.9C81.5 30.7 81.5 32.5 81.3 32.9C81.3 32.9 81.2 33.3 81.2 33.7C81.0 34.7 80.7 35.4 80.3 35.4C80.0 35.4 79.8 35.8 79.5 36.9C79.3 37.9 79.3 38.2 79.6 38.2C79.9 38.2 79.7 39.0 79.0 41.0C78.9 41.2 78.8 41.5 78.8 41.7C78.7 42.0 78.7 42.0 78.6 41.6L78.6 41.1L78.3 41.5C77.6 42.4 77.4 44.2 78.0 43.7C78.3 43.4 78.2 44.2 77.9 44.8C77.4 45.6 76.4 45.7 76.0 45.0C76.0 44.8 75.7 44.0 75.4 43.1C75.1 42.2 74.8 41.2 74.7 40.9C74.4 39.8 73.7 38.3 73.3 37.6C73.1 37.2 72.9 36.8 72.9 36.7C72.9 35.3 69.4 34.8 67.3 35.8C65.1 36.8 63.7 40.3 65.2 41.0C65.6 41.1 65.6 41.7 65.3 42.0C65.1 42.2 65.1 42.3 65.1 42.5C65.2 42.7 65.2 43.2 65.3 43.7C65.3 44.3 65.4 44.6 65.6 44.7C66.0 45.0 66.1 46.3 65.7 46.7C65.3 47.1 65.3 47.7 65.7 48.1C66.2 48.5 66.2 49.3 65.8 49.6C65.6 49.8 65.5 49.9 65.6 50.0C65.6 50.1 65.6 50.3 65.5 50.6C65.4 51.2 65.3 52.6 65.5 53.2C65.6 53.5 65.7 54.3 65.8 55.1C66.0 56.0 66.1 56.4 66.2 56.6C66.5 56.8 66.5 57.3 66.3 57.5C66.0 57.7 65.2 59.4 65.2 59.7C65.2 59.9 65.3 60.0 65.4 60.1C65.7 60.3 65.7 60.7 65.3 61.0C64.9 61.3 64.7 62.0 64.8 62.8C64.8 63.3 64.8 63.8 64.4 64.9C64.2 65.8 64.0 66.7 64.0 67.0C63.4 71.0 58.5 75.3 51.7 78.0C49.9 78.7 49.1 79.2 48.6 80.0C46.6 83.0 43.5 84.1 39.1 83.3ZM24.2 70.5C24.1 70.4 23.8 69.9 23.6 69.4C23.2 68.7 22.9 68.2 22.6 68.0C20.9 66.7 19.2 59.7 19.9 57.0C20.2 55.6 20.2 54.9 19.8 54.8C18.4 54.4 19.9 44.1 21.7 41.8C21.9 41.5 22.2 40.9 22.3 40.3C22.7 39.2 23.0 38.9 23.7 38.9C24.3 38.9 24.7 39.2 24.7 39.9C24.7 40.1 24.8 40.5 24.9 40.7C25.3 41.4 25.2 42.0 24.8 42.4C24.4 42.9 24.4 42.9 24.7 43.9C25.0 44.9 25.0 44.9 24.3 47.9C23.9 49.6 23.7 51.1 23.7 51.9C23.7 54.4 23.6 56.1 23.2 56.8C22.5 58.4 22.8 61.0 23.8 61.5C24.9 62.1 25.6 63.5 25.2 64.3C24.7 65.5 24.6 67.8 24.9 68.4C25.4 69.4 25.0 70.9 24.2 70.5ZM31.1 40.0C30.6 39.6 30.7 37.5 31.3 36.8C32.4 35.6 33.7 35.4 34.8 36.2C35.7 36.8 36.0 36.7 36.6 35.8C38.2 33.2 46.0 32.5 49.1 34.7C49.2 34.8 49.8 35.0 50.4 35.1C52.1 35.4 53.6 36.2 53.6 36.8C53.6 38.0 52.6 38.6 51.3 38.2C51.0 38.1 50.5 38.0 50.3 38.0C49.4 37.8 49.7 37.7 50.9 37.7C52.0 37.7 52.4 37.7 52.2 37.5C52.2 37.4 51.9 37.4 51.5 37.4C50.9 37.5 50.6 37.4 50.2 37.3C49.1 36.9 43.5 36.6 42.3 37.0C41.9 37.1 41.2 37.2 40.9 37.3C40.5 37.4 39.8 37.6 39.3 37.9C38.5 38.3 38.4 38.3 37.2 38.3C36.2 38.3 36.0 38.3 35.8 38.5C35.2 39.3 35.1 39.3 34.3 39.2C32.7 39.0 32.0 39.2 32.5 39.8C32.7 40.0 32.6 40.1 31.9 40.2C31.5 40.2 31.4 40.2 31.1 40.0ZM38.0 38.8C38.0 38.6 38.1 38.6 38.7 38.5C39.4 38.5 39.5 38.6 39.0 38.8C38.5 39.0 37.9 39.0 38.0 38.8Z"/></symbol>
+      <symbol id="seta" viewBox="0 0 16 16"><path d="M4.5 11.5l7-7M5.5 4.5h6v6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="mais" viewBox="0 0 16 16"><path d="M8 2.5v11M2.5 8h11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+      <symbol id="tesoura" viewBox="0 0 24 48"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M10.5 30L13 3.5M13.5 30L11 3.5"/><circle cx="7.5" cy="37.5" r="4.6"/><circle cx="16.5" cy="37.5" r="4.6"/><path d="M10.6 33.2l1.4-3.2 1.4 3.2"/></g></symbol>
+    </defs>
+  </svg>
+
+  <main id="topo">
+    <!-- HERO: abre como a tela da abertura (cabelo + pente passando) e assenta na cadeira sob o foco -->
+    <section class="hero" data-cena aria-labelledby="hero-titulo">
+      <div class="hero__fixo">
+        <div class="hero__cabelo" aria-hidden="true"></div>
+        <div class="hero__foco" aria-hidden="true"></div>
+        <svg class="hero__trilha" aria-hidden="true"></svg>
+        <img class="hero__pente" src="./img/ferramentas/pente.webp" alt="" aria-hidden="true" decoding="async">
+
+        <h1 class="hero__nome" id="hero-titulo">
+          <span class="hero__frase" data-ui>
+            <span class="hero__frase-leve">Você escolhe o corte.</span>
+            <span class="hero__frase-forte">Quem faz é a</span>
+          </span>
+          <span class="hero__p hero__p--1" data-t="barbearia">barbearia</span>
+          <span class="hero__p hero__p--2" data-t="bitencourt">bitencourt</span>
+        </h1>
+        <canvas class="hero__gl" aria-hidden="true"></canvas>
+
+        <p class="hero__status mono" data-ui><span class="ponto" aria-hidden="true"></span><span data-status>5,0 no Google · 114 avaliações</span></p>
+        <div class="hero__base" data-ui>
+          <p class="hero__texto">Corte, barba e sobrancelha, de segunda a domingo. <strong>É por ordem de chegada: pergunte da fila antes de sair de casa.</strong></p>
+          <div class="hero__botoes">
+            <button class="botao botao--claro botao--seta" type="button" data-agendar>Perguntar da fila</button>
+            <a class="botao botao--linha" href="#cortes">Ver cortes</a>
+          </div>
+        </div>
+
+        <div class="abertura__ui" aria-hidden="true">
+          <p class="abertura__canto abertura__canto--se mono">Barbearia Bitencourt</p>
+          <button class="abertura__pular mono" type="button" tabindex="-1">Pular →</button>
+          <p class="abertura__canto abertura__canto--ie mono">Corte · barba · sobrancelha</p>
+          <p class="abertura__canto abertura__canto--id mono">Pente <b data-contador>#8</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- #0 O CARDÁPIO: serviços numerados como os pentes da máquina; a ferramenta do serviço segue o cursor -->
+    <section class="cardapio secao secao--clara" id="cardapio" aria-labelledby="cardapio-titulo">
+      <div class="secao__miolo">
+        <p class="rotulo mono">#0 · Cardápio</p>
+        <h2 class="titulo" id="cardapio-titulo" data-titulo><span class="leve">Todo corte</span> <span class="forte">tem um número.</span></h2>
+        <p class="secao__texto">Escolha o serviço e avise que você vem. A mensagem já abre pronta no WhatsApp da barbearia.</p>
+        <ol class="cardapio__lista" data-lista>
+          <li class="linha" data-servico="0" data-ferramenta="navalha">
+            <span class="linha__num">#0</span>
+            <span class="linha__nome"><strong>Corte navalhado</strong><small>acabamento na navalha, contorno bem marcado</small></span>
+            <span class="linha__tempo mono">navalha</span>
+            <span class="linha__preco">R$ 25</span>
+            <button class="pilula" type="button" data-agendar="0">Quero esse</button>
+          </li>
+          <li class="linha" data-servico="1" data-ferramenta="maquina">
+            <span class="linha__num">#1</span>
+            <span class="linha__nome"><strong>Máquina e tesoura</strong><small>máquina dos lados, tesoura em cima</small></span>
+            <span class="linha__tempo mono">máquina</span>
+            <span class="linha__preco">R$ 25</span>
+            <button class="pilula" type="button" data-agendar="1">Quero esse</button>
+          </li>
+          <li class="linha" data-servico="2" data-ferramenta="tesoura">
+            <span class="linha__num">#2</span>
+            <span class="linha__nome"><strong>Corte na tesoura</strong><small>para quem não quer máquina</small></span>
+            <span class="linha__tempo mono">tesoura</span>
+            <span class="linha__preco">R$ 25</span>
+            <button class="pilula" type="button" data-agendar="2">Quero esse</button>
+          </li>
+          <li class="linha" data-servico="3" data-ferramenta="maquina">
+            <span class="linha__num">#3</span>
+            <span class="linha__nome"><strong>Corte na máquina</strong><small>baixo, prático e rápido</small></span>
+            <span class="linha__tempo mono">máquina</span>
+            <span class="linha__preco">R$ 20</span>
+            <button class="pilula" type="button" data-agendar="3">Quero esse</button>
+          </li>
+          <li class="linha" data-servico="4" data-ferramenta="pincel">
+            <span class="linha__num">#4</span>
+            <span class="linha__nome"><strong>Barba</strong><small>desenho, linha e acabamento</small></span>
+            <span class="linha__tempo mono">pincel</span>
+            <span class="linha__preco">R$ 20</span>
+            <button class="pilula" type="button" data-agendar="4">Quero esse</button>
+          </li>
+          <li class="linha" data-servico="5" data-ferramenta="navalha">
+            <span class="linha__num">#5</span>
+            <span class="linha__nome"><strong>Sobrancelha</strong><small>limpa e alinhada</small></span>
+            <span class="linha__tempo mono">navalha</span>
+            <span class="linha__preco">R$ 8</span>
+            <button class="pilula" type="button" data-agendar="5">Quero esse</button>
+          </li>
+          <li class="linha" data-servico="6" data-ferramenta="aparador">
+            <span class="linha__num">#6</span>
+            <span class="linha__nome"><strong>Pezinho</strong><small>nuca e contorno em dia entre um corte e outro</small></span>
+            <span class="linha__tempo mono">aparador</span>
+            <span class="linha__preco">R$ 10</span>
+            <button class="pilula" type="button" data-agendar="6">Quero esse</button>
+          </li>
+          <li class="linha" data-servico="7" data-ferramenta="pincel">
+            <span class="linha__num">#7</span>
+            <span class="linha__nome"><strong>Pigmentação</strong><small>para preencher falhas e marcar o contorno</small></span>
+            <span class="linha__tempo mono">pincel</span>
+            <span class="linha__preco">R$ 20</span>
+            <button class="pilula" type="button" data-agendar="7">Quero esse</button>
+          </li>
+          <li class="linha" data-servico="8" data-ferramenta="pente">
+            <span class="linha__num">#8</span>
+            <span class="linha__nome"><strong>Luzes</strong><small>mechas claras para mudar o visual</small></span>
+            <span class="linha__tempo mono">pente</span>
+            <span class="linha__preco">R$ 70</span>
+            <button class="pilula" type="button" data-agendar="8">Quero esse</button>
+          </li>
+          <li class="linha" data-servico="9" data-ferramenta="pente">
+            <span class="linha__num">#9</span>
+            <span class="linha__nome"><strong>Platinado</strong><small>descolorido por inteiro</small></span>
+            <span class="linha__tempo mono">pente</span>
+            <span class="linha__preco">R$ 100</span>
+            <button class="pilula" type="button" data-agendar="9">Quero esse</button>
+          </li>
+        </ol>
+        <p class="cardapio__pe mono">Valores da tabela da barbearia (2025): confirme no WhatsApp</p>
+      </div>
+      <div class="cardapio__ferramenta" aria-hidden="true"></div>
+    </section>
+
+    <!-- #1 POR QUE AGENDAR: a frase no meio; relógio, pomada e borrifador giram em volta e trocam o dado de baixo -->
+    <section class="manifesto secao--clara" id="porque" data-cena aria-labelledby="manifesto-titulo">
+      <div class="manifesto__fixo">
+        <p class="rotulo mono manifesto__rotulo">#1 · Por que avisar antes</p>
+        <canvas class="manifesto__gl manifesto__gl--fundo" aria-hidden="true"></canvas>
+        <h2 class="manifesto__frase" id="manifesto-titulo" data-titulo>
+          <span class="leve">Ninguém merece sair de casa e encontrar</span>
+          <span class="forte">a barbearia cheia.</span>
+        </h2>
+        <canvas class="manifesto__gl manifesto__gl--frente"></canvas>
+        <div class="manifesto__pilula" aria-live="polite">
+          <span class="manifesto__grande" data-fato-grande>7 dias</span>
+          <span class="manifesto__legenda mono" data-fato-legenda>aberta de segunda a domingo</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- #2 AS CADEIRAS: quatro espelhos com luminária; o escolhido abre e acende -->
+    <section class="espelhos secao secao--escura" id="espelhos" data-cena aria-labelledby="espelhos-titulo">
+      <div class="espelhos__fixo">
+        <div class="secao__miolo">
+          <p class="rotulo mono">#2 · Os estilos</p>
+          <h2 class="titulo" id="espelhos-titulo" data-titulo><span class="leve">Quatro espelhos.</span> <span class="forte">Qual é o seu?</span></h2>
+          <p class="secao__texto">Escolha um espelho para acender a luz dele. Imagens ilustrativas: as fotos dos cortes da Bitencourt entram aqui.</p>
+          <div class="espelhos__fila" role="tablist" aria-label="Estilos">
+            <button class="espelho is-ativo" type="button" role="tab" aria-selected="true" data-estilo="0">
+              <span class="espelho__luminaria" aria-hidden="true"><i></i></span>
+              <span class="espelho__vidro"><img src="./img/espelho-1.webp" alt="Corte com risco na lateral e barba alinhada" loading="lazy" decoding="async"></span>
+              <span class="espelho__info"><span class="espelho__num">#1</span><span class="espelho__nome">Navalhado</span><span class="espelho__extra mono">Contorno marcado na navalha</span></span>
+            </button>
+            <button class="espelho" type="button" role="tab" aria-selected="false" data-estilo="1">
+              <span class="espelho__luminaria" aria-hidden="true"><i></i></span>
+              <span class="espelho__vidro"><img src="./img/espelho-2.webp" alt="Degradê na máquina com textura em cima" loading="lazy" decoding="async"></span>
+              <span class="espelho__info"><span class="espelho__num">#2</span><span class="espelho__nome">Máquina</span><span class="espelho__extra mono">Lateral baixa, textura em cima</span></span>
+            </button>
+            <button class="espelho" type="button" role="tab" aria-selected="false" data-estilo="2">
+              <span class="espelho__luminaria" aria-hidden="true"><i></i></span>
+              <span class="espelho__vidro"><img src="./img/espelho-3.webp" alt="Corte na tesoura visto de costas" loading="lazy" decoding="async"></span>
+              <span class="espelho__info"><span class="espelho__num">#3</span><span class="espelho__nome">Tesoura</span><span class="espelho__extra mono">Na tesoura, nuca bem acabada</span></span>
+            </button>
+            <button class="espelho" type="button" role="tab" aria-selected="false" data-estilo="3">
+              <span class="espelho__luminaria" aria-hidden="true"><i></i></span>
+              <span class="espelho__vidro"><img src="./img/espelho-4.webp" alt="Barba cheia desenhada, de lado" loading="lazy" decoding="async"></span>
+              <span class="espelho__info"><span class="espelho__num">#4</span><span class="espelho__nome">Barba</span><span class="espelho__extra mono">Volume, linha e acabamento</span></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORTES: filtro por barbeiro; a foto vira de costas no hover (no toque, no toque) -->
+    <section class="cortes secao secao--escura" id="cortes" aria-labelledby="cortes-titulo">
+      <div class="secao__miolo">
+        <h2 class="sr" id="cortes-titulo">Cortes da Bitencourt</h2>
+        <div class="filtros" role="group" aria-label="Filtrar cortes por estilo">
+          <button class="filtro is-ativo" type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+          <button class="filtro" type="button" data-filtro="maquina" aria-pressed="false">Máquina</button>
+          <button class="filtro" type="button" data-filtro="tesoura" aria-pressed="false">Tesoura</button>
+          <button class="filtro" type="button" data-filtro="barba" aria-pressed="false">Barba</button>
+        </div>
+        <ul class="cortes__grade">
+          <li class="corte" data-barbeiro="maquina">
+            <button class="corte__foto" type="button" aria-label="Degradê na máquina: ver de perto">
+              <img class="corte__frente" src="./img/cortes/corte-1-frente.webp" alt="Degradê baixo com contorno marcado, de lado" loading="lazy" decoding="async">
+              <img class="corte__costas" src="./img/cortes/corte-1-costas.webp" alt="" loading="lazy" decoding="async">
+              <span class="corte__dica mono">Ver de perto</span>
+            </button>
+            <div class="corte__pe"><h3>Degradê na máquina</h3><span class="corte__preco mono">máquina</span><button class="corte__agendar mono" type="button" data-agendar="3" data-corte="Degradê na máquina">Quero este corte</button></div>
+          </li>
+          <li class="corte" data-barbeiro="barba">
+            <button class="corte__foto" type="button" aria-label="Barba desenhada: ver de perto">
+              <img class="corte__frente" src="./img/cortes/corte-2-frente.webp" alt="Barba cheia com linha marcada" loading="lazy" decoding="async">
+              <img class="corte__costas" src="./img/cortes/corte-2-costas.webp" alt="" loading="lazy" decoding="async">
+              <span class="corte__dica mono">Ver de perto</span>
+            </button>
+            <div class="corte__pe"><h3>Barba desenhada</h3><span class="corte__preco mono">barba</span><button class="corte__agendar mono" type="button" data-agendar="4" data-corte="Barba desenhada">Quero este corte</button></div>
+          </li>
+          <li class="corte" data-barbeiro="tesoura">
+            <button class="corte__foto" type="button" aria-label="Topete com textura: ver de perto">
+              <img class="corte__frente" src="./img/cortes/corte-3-frente.webp" alt="Topete com textura e lateral baixa" loading="lazy" decoding="async">
+              <img class="corte__costas" src="./img/cortes/corte-3-costas.webp" alt="" loading="lazy" decoding="async">
+              <span class="corte__dica mono">Ver de perto</span>
+            </button>
+            <div class="corte__pe"><h3>Topete com textura</h3><span class="corte__preco mono">tesoura</span><button class="corte__agendar mono" type="button" data-agendar="1" data-corte="Topete com textura">Quero este corte</button></div>
+          </li>
+          <li class="corte" data-barbeiro="tesoura">
+            <button class="corte__foto" type="button" aria-label="Clássico de lado: ver de perto">
+              <img class="corte__frente" src="./img/cortes/corte-4-frente.webp" alt="Corte clássico penteado para o lado" loading="lazy" decoding="async">
+              <img class="corte__costas" src="./img/cortes/corte-4-costas.webp" alt="" loading="lazy" decoding="async">
+              <span class="corte__dica mono">Ver de perto</span>
+            </button>
+            <div class="corte__pe"><h3>Clássico de lado</h3><span class="corte__preco mono">tesoura</span><button class="corte__agendar mono" type="button" data-agendar="2" data-corte="Clássico de lado">Quero este corte</button></div>
+          </li>
+          <li class="corte" data-barbeiro="barba">
+            <button class="corte__foto" type="button" aria-label="Barba cheia: ver de perto">
+              <img class="corte__frente" src="./img/cortes/corte-5-frente.webp" alt="Barba longa aparada, de lado" loading="lazy" decoding="async">
+              <img class="corte__costas" src="./img/cortes/corte-5-costas.webp" alt="" loading="lazy" decoding="async">
+              <span class="corte__dica mono">Ver de perto</span>
+            </button>
+            <div class="corte__pe"><h3>Barba cheia</h3><span class="corte__preco mono">barba</span><button class="corte__agendar mono" type="button" data-agendar="4" data-corte="Barba cheia">Quero este corte</button></div>
+          </li>
+          <li class="corte" data-barbeiro="tesoura">
+            <button class="corte__foto" type="button" aria-label="Penteado para trás: ver de perto">
+              <img class="corte__frente" src="./img/cortes/corte-6-frente.webp" alt="Cabelo penteado para trás, de lado" loading="lazy" decoding="async">
+              <img class="corte__costas" src="./img/cortes/corte-6-costas.webp" alt="" loading="lazy" decoding="async">
+              <span class="corte__dica mono">Ver de perto</span>
+            </button>
+            <div class="corte__pe"><h3>Penteado para trás</h3><span class="corte__preco mono">tesoura</span><button class="corte__agendar mono" type="button" data-agendar="2" data-corte="Penteado para trás">Quero este corte</button></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- #6 ONDE FICA: endereço, horário (hoje marcado) e o mapa desenhado com o caminho do metrô -->
+    <section class="endereco secao secao--escura" id="endereco" aria-labelledby="endereco-titulo">
+      <div class="secao__miolo endereco__miolo">
+        <div class="endereco__texto">
+          <p class="rotulo mono">#3 · Onde fica</p>
+          <h2 class="titulo titulo--duas" id="endereco-titulo" data-titulo><span class="leve">Chega mais,</span> <span class="forte">senta aí.</span></h2>
+          <address class="endereco__lugar">R. Antártida, Parque Araguari<br>Cidade Ocidental, GO<br>Perto do balão do Friburgo<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Barbearia+Bitencourt+Cidade+Ocidental+GO" target="_blank" rel="noopener" class="endereco__fone">Como chegar</a><br><a href="https://wa.me/" target="_blank" rel="noopener" class="endereco__fone" data-zap>Chamar no WhatsApp</a></address>
+          <dl class="horario mono">
+            <div data-dias="1"><dt>Segunda</dt><dd>9h às 18h</dd></div>
+            <div data-dias="2-6"><dt>Ter – sáb</dt><dd>9h às 20h</dd></div>
+            <div data-dias="0"><dt>Domingo</dt><dd>9h às 12h</dd></div>
+          </dl>
+          <p class="adesivo mono">Por ordem de chegada</p>
+        </div>
+        <figure class="mapa">
+          <svg class="mapa__svg" viewBox="0 0 600 520" role="img" aria-label="Mapa ilustrativo com o caminho até a Barbearia Bitencourt">
+            <g class="mapa__ruas" fill="none" stroke-linecap="round">
+              <path d="M-40 150 L640 -60"/><path d="M-40 380 L640 170"/><path d="M-40 610 L640 400"/>
+              <path d="M60 -40 L380 560"/><path d="M300 -40 L620 560"/><path d="M-120 60 L200 660"/>
+              <path class="fina" d="M-40 265 L640 55"/><path class="fina" d="M-40 495 L640 285"/>
+            </g>
+            <path class="mapa__rota" d="M150 372 L262 337 L335 314 L428 287" fill="none"/>
+            <g class="mapa__metro"><circle cx="150" cy="372" r="11"/><text class="mono" x="132" y="410">Você</text></g>
+            <g class="mapa__nos"><circle class="mapa__pulso" cx="452" cy="280" r="26"/><circle cx="452" cy="280" r="26"/><text class="mono" x="404" y="336">Bitencourt</text></g>
+          </svg>
+          <figcaption class="mono">Mapa ilustrativo</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ANTES DE AGENDAR: o título sai do desfoque; perguntas em acordeão; a vaga para barbeiros -->
+    <section class="duvidas secao secao--escura" id="duvidas" aria-labelledby="duvidas-titulo">
+      <div class="secao__miolo duvidas__miolo">
+        <h2 class="titulo duvidas__titulo" id="duvidas-titulo" data-titulo="desfoque"><span class="leve">Antes de</span> <span class="forte">vir.</span></h2>
+        <div class="acordeao">
+          <details><summary>Precisa marcar horário?<svg viewBox="0 0 16 16"><use href="#mais"/></svg></summary><div class="acordeao__corpo"><p>Não. O atendimento é por ordem de chegada, de segunda a domingo.</p></div></details>
+          <details><summary>Para que serve avisar pelo site?<svg viewBox="0 0 16 16"><use href="#mais"/></svg></summary><div class="acordeao__corpo"><p>Para perguntar como está o movimento antes de sair de casa. Você escolhe o serviço e a hora, e a mensagem abre pronta no WhatsApp. Ela não guarda lugar.</p></div></details>
+          <details><summary>Abre no domingo?<svg viewBox="0 0 16 16"><use href="#mais"/></svg></summary><div class="acordeao__corpo"><p>Abre, das 9h às 12h. Na segunda vai até as 18h e, de terça a sábado, até as 20h.</p></div></details>
+          <details><summary>Posso levar uma foto de referência?<svg viewBox="0 0 16 16"><use href="#mais"/></svg></summary><div class="acordeao__corpo"><p>Pode e ajuda muito. Mostre na cadeira ou mande antes, na mesma conversa do WhatsApp.</p></div></details>
+          <details><summary>Tem plano?<svg viewBox="0 0 16 16"><use href="#mais"/></svg></summary><div class="acordeao__corpo"><p>Tem. Pergunte pelos planos no WhatsApp da barbearia.</p></div></details>
+        </div>
+      </div>
+      <div class="secao__miolo">
+        <aside class="vaga">
+          <svg class="vaga__icone" viewBox="0 0 24 48" aria-hidden="true"><use href="#tesoura"/></svg>
+          <p><span class="leve">Viu um corte e gostou?</span> <strong>Mande a foto e peça igual.</strong></p>
+          <a class="botao botao--linha botao--pequeno" href="https://wa.me/" target="_blank" rel="noopener" data-zap>Mandar foto</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- FECHO: o próximo horário de verdade e o nome inteiro, aceso pelo foco -->
+    <section class="fecho secao--escura" id="fecho" data-fecho aria-labelledby="fecho-titulo">
+      <div class="secao__miolo fecho__linha">
+        <h2 class="fecho__titulo" id="fecho-titulo" data-titulo><span class="leve" data-fecho-leve>A cadeira te espera.</span> <span class="forte" data-fecho-hora>É só chegar.</span></h2>
+        <button class="botao botao--claro botao--seta" type="button" data-agendar>Perguntar da fila</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p class="rodape__nome" aria-hidden="true"><span>bitencourt</span></p>
+    <div class="rodape__pe">
+      <nav class="rodape__links" aria-label="Rodapé">
+        <a href="#cardapio">Serviços</a><a href="#espelhos">Estilos</a><a href="#cortes">Cortes</a><a href="#endereco">Endereço</a><a href="#duvidas">Dúvidas</a>
+      </nav>
+      <p class="rodape__nota mono">Proposta de site criada por Ítalo Sousa. Ainda não é o site oficial. Imagens de cortes ilustrativas.</p>
+      <p class="rodape__nota mono">Barbearia Bitencourt · Cadeira 3D: “Barber Chair”, de sweedboy69 (CC BY 4.0)</p>
+    </div>
+  </footer>
+
+  <!-- AGENDAMENTO: gaveta em três passos; o conteúdo é montado pelo src/agenda.js -->
+  <div class="agenda" hidden>
+    <div class="agenda__veu" data-fechar></div>
+    <aside class="agenda__gaveta" role="dialog" aria-modal="true" aria-labelledby="agenda-titulo">
+      <header class="agenda__topo">
+        <p class="agenda__passo mono" data-passo-rotulo>Passo 1 de 3</p>
+        <h2 class="agenda__titulo" id="agenda-titulo" data-passo-titulo>Escolha o serviço</h2>
+        <span class="agenda__barra" aria-hidden="true"><i></i></span>
+        <button class="agenda__fechar" type="button" data-fechar aria-label="Fechar"><svg viewBox="0 0 16 16"><use href="#mais"/></svg></button>
+      </header>
+      <div class="agenda__corpo" data-corpo></div>
+      <footer class="agenda__rodape">
+        <p class="agenda__resumo mono" data-resumo>Nada escolhido ainda</p>
+        <button class="agenda__voltar" type="button" data-voltar>Voltar</button>
+        <button class="botao botao--claro botao--pequeno agenda__seguir" type="button" data-seguir disabled>Continuar</button>
+      </footer>
+    </aside>
+  </div>
+
+</body>
+</html>
